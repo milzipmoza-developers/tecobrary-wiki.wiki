@@ -7,14 +7,19 @@
 * [AWS Architecture](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Bcommon%5D-AWS-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
 
 #### tecobrary-express
+* [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-express)
 
 #### tecobrary-spring
+* [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-spring)
 * [도메인 설계](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-spring%5D-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%84%A4%EA%B3%84)
 
 #### tecobrary-noti-slackbot
+* [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-noti-slackbot)
 
 #### tecobrary-admin-client-v1
+* [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-admin-client-v1)
 
 #### tecobrary-react-user-client
+* [레포지토리 바로가기](https://github.com/milzipmoza-developers/tecobrary-react-user-client)
 
  
