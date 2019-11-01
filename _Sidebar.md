@@ -3,7 +3,7 @@
 * [Home](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki)
 
 #### common
-* [이용 방법]()
+* [이용 방법](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Bcommon%5D-%EC%9D%B4%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 * [AWS Architecture](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Bcommon%5D-AWS-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
 
 #### tecobrary-express
