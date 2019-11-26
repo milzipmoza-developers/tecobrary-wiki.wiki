@@ -26,10 +26,11 @@
     * 초기 버전 및 현재(19.11.01) 운영 중인 Node Express 기반의 API입니다.
     * 2019년 10월 16일부터 Node Express API의 커밋은 해당 레포지토리에 남깁니다.
 
-2. 테코브러리 Spring REST Api - [tecobrary-spring](https://github.com/TheDevLuffy/tecobrary-spring)
+2. 테코브러리 Spring REST Api - [tecobrary-server-api-v2](https://github.com/milzipmoza-developers/tecobrary-server-api-v2)
 
     * 초기 버전 및 현재(19.11.01) 운영 중인 Node Express 기반 프로젝트를 SpringBoot 를 이용해 리팩토링하는 프로젝트입니다.
     * 현재(19.11.01) Zenhub 를 이용해 프로젝트를 관리합니다.
+    * 우아한테크코스 1기 레벨4(19.11.26 - 19.12.27) 의 프로젝트 주제로 선정되어 팀 프로젝트로 진행합니다.
 
 3. 테코브러리 희망/신착도서 알림봇 - [tecobrary-noti-slackbot](https://github.com/TheDevLuffy/tecobrary-noti-slackbot)
 
