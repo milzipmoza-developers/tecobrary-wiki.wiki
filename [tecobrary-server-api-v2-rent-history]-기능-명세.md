@@ -16,7 +16,7 @@
             userId: rent_request_user_id
         }
 
-4. [delete] /rents  serial 을 받아 도서 반납을 처리한다.
+4. [delete] **/rents**  serial 을 받아 도서 반납을 처리한다.
 
         {
             serial: target_serial
