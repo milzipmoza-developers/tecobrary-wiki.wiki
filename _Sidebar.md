@@ -13,25 +13,25 @@
 * [레포지토리 바로가기](https://github.com/milzipmoza-developers/tecobrary-server-api-v2)
 * [도메인 설계](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-spring%5D-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%84%A4%EA%B3%84)
 
-##### User
+1. User
 
-* [기능 명세]()
+    * [기능 명세]()
 
-##### LibraryBook
+2. LibraryBook
 
-* [기능 명세]()
+    * [기능 명세]()
 
-##### Serial
+3. Serial
 
-* [기능 명세]()
+    * [기능 명세]()
 
-##### WishBook
+4. WishBook
 
-* [기능 명세]()
+    * [기능 명세]()
 
-##### RentHistory
+5. RentHistory
 
-* [기능 명세]()
+    * [기능 명세]()
 
 #### tecobrary-noti-slackbot
 * [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-noti-slackbot)
