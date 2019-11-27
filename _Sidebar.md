@@ -23,7 +23,7 @@
 
 3. Serial
 
-    * [기능 명세]()
+    * [기능 명세](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2-serial%5D-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
 
 4. WishBook
 
