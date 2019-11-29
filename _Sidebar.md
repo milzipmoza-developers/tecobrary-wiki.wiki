@@ -1,6 +1,7 @@
 ## 목차
 
 * [Home](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki)
+* [필독, 프로젝트 참여자를 위한 공통 수칙](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5B%ED%95%84%EB%8F%85%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B3%B5%ED%86%B5-%EC%88%98%EC%B9%99)
 
 #### common
 * [이용 방법](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Bcommon%5D-%EC%9D%B4%EC%9A%A9-%EB%B0%A9%EB%B2%95)
