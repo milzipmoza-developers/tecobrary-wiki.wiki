@@ -41,7 +41,7 @@
 #### tecobrary-admin-client-v1
 * [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-admin-client-v1)
 
-#### tecobrary-react-user-client
-* [레포지토리 바로가기](https://github.com/milzipmoza-developers/tecobrary-react-user-client)
+#### tecobrary-user-client-v2
+* [레포지토리 바로가기](https://github.com/milzipmoza-developers/tecobrary-user-client-v2)
 
  
