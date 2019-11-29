@@ -44,12 +44,14 @@
     * tecobrary 의 어드민 페이지입니다.
     * 프론트엔드 프레임워크인 Vue 로 작성한 프로젝트 입니다.
 
-5. 테코브러리 유저 v2 - [tecobrary-react-user-client](https://github.com/milzipmoza-developers/tecobrary-react-user-client)
+5. 테코브러리 유저 v2 - [tecobrary-user-client-v2](https://github.com/milzipmoza-developers/tecobrary-user-client-v2)
 
     * 배포 예정
     * 2기를 위한 Tecobrary User Client 입니다.
     * 프론트엔드 라이브러리 React 로 작성합니다.
     * 최종 배포 목표는 PWA 입니다.
+    * 로그
+         * 2019.11.29 레포지토리 이름을 tecobrary-react-user-client 에서 tecobrary-user-client-v2 로 변경합니다.
 
 6. 우아한테크도서관 - [woowahan-library](https://github.com/mrkwon/woowahan-library/)
 
