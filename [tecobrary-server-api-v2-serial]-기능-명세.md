@@ -22,7 +22,7 @@
         ```javascript
             {
                 "bookId": "target_book_id",
-                "id": "new_serial"
+                "serial": "new_serial"
             }
         ```
 
