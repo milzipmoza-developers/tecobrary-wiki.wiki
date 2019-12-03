@@ -14,15 +14,17 @@
     [
       {
         id: 50,
-        rentDate: 2019-11-22T09:13:09.000Z,
+        serial: 100,
         title: '그림으로 배우는 HTTP & Network Basic (재미있게 배워보는 웹과 네트워크 입문)',
-        serial: 100
+        userId: 12,
+        rentDate: 2019-11-22T09:13:09.000Z
       },
       {
         id: 51,
-        rentDate: 2019-11-22T09:13:13.000Z,
+        serial: 82,
         title: '소프트웨어 장인 (프로페셔널리즘, 실용주의, 자부심)',
-        serial: 82
+        userId: 12,
+        rentDate: 2019-11-22T09:13:13.000Z
       }
     ]
     ```
