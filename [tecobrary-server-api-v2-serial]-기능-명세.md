@@ -45,12 +45,11 @@
                     "message": "해당하는 일련번호가 이미 존재합니다."
                 }
 
-3. [delete] **/serials** id 에 해당하는 도서 serial 삭제
+3. [delete] **/serials?id=1** id 에 해당하는 도서 serial 삭제
     - MANAGER, KING 권한
-    - req
-
-            {
-                id: target_serial_id
-            }
-
     - res
+        ```javascript
+            {
+                "message": "해당 일련번호를 삭제하였습니다."
+            }
+        ```
