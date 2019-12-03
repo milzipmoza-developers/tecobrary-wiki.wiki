@@ -8,7 +8,6 @@
 ### 기능 명세
 
 1. [get] **/rents/:userId** 해당 유저의 전체 도서 대여 목록을 반환한다.
-
     * res
     ```javascript
     [
@@ -29,7 +28,41 @@
     ]
     ```
 
-2. [get] **/rents/all?page=1&number=10** 모든 유저 전체의 도서 대여 목록을 반환한다.
+2. [get] **/rents/all?page=1&number=4** 모든 유저의 페이지에 맞고 number 수 만큼 전체의 도서 대여 목록을 반환한다.
+    * res
+    ```javascript
+    [
+      {
+        id: 23,
+        userName: '타노',
+        title: 'SQL 첫걸음 (하루 30분 36강으로 배우는 완전 초보의 SQL 따라잡기)',
+        serial: 21,
+        rentDate: 2019-10-28T06:59:46.000Z
+      },
+      {
+        id: 31,
+        userName: '안나',
+        title: '해커와 화가',
+        serial: 126,
+        rentDate: 2019-11-04T07:58:23.000Z
+      },
+      {
+        id: 37,
+        userName: '흐엉',
+        title: '열혈강의 자바 웹 개발 워크북 (MVC 아키텍처 마이바티스 스프링으로 만드는 실무형 개발자 로드맵)',
+        serial: 5,
+        rentDate: 2019-11-07T00:51:40.000Z
+      },
+      {
+        id: 39,
+        userName: '흐엉',
+        title: '코딩을 지탱하는 기술 (원리로 깨우치는 프로그래밍 기법)',
+        serial: 2,
+        rentDate: 2019-11-11T03:48:41.000Z
+      }
+    ]
+    ```
+
 3. [post] **/rents**  serial과 userId 를 받아 도서 대여를 처리한다.
 
         {
