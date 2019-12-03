@@ -9,10 +9,10 @@
     - res
         ```javascript
             [
-                  { "id": "10", "status": "false" },
-                  { "id": "11", "status": "false" },
-                  { "id": "12", "status": "false" },
-                  { "id": "13", "status": "false" }
+                  { "serialNumber": 10, "status": false },
+                  { "serialNumber": 11, "status": false },
+                  { "serialNumber": 12, "status": false },
+                  { "serialNumber": 13, "status": false }
             ]
         ```
 
@@ -33,6 +33,7 @@
                 "serial": {
                     "status": false,
                     "id": 2,
+                    "serialNumber": 300,
                     "bookId": 1,
                     "updatedAt": "2019-11-25T08:54:45.314Z",
                     "createdAt": "2019-11-25T08:54:45.314Z"
