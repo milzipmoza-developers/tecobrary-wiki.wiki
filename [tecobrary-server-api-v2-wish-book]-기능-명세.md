@@ -52,3 +52,11 @@
         ```
     
 4. [delete] **/wishes?id=1** 아이디1 에 해당하는 해당하는 wish book 삭제
+    * res
+        ```javascript
+        { message: 'success' }
+        ```
+            1. WishBookNotFoundError
+                ```javascript
+                { message: '해당 희망 도서를 찾을 수 없습니다.' }
+                ```
