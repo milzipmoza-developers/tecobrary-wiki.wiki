@@ -56,7 +56,7 @@
         ```javascript
         { message: 'success' }
         ```
-            1. WishBookNotFoundError
-                ```javascript
-                { message: '해당 희망 도서를 찾을 수 없습니다.' }
-                ```
+        * WishBookNotFoundError
+            ```javascript
+            { message: '해당 희망 도서를 찾을 수 없습니다.' }
+            ```
