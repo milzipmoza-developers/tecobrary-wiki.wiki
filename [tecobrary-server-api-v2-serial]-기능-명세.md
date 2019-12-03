@@ -13,14 +13,15 @@
 2. [post] **/serials** id 에 해당하는 도서에 serial 을 추가
     - MANAGER, KING 권한
     - req
-
+        ```javascript
             {
                 bookId: target_book_id,
                 id: new_serial
             }
+        ```
 
     - res
-
+        ```javascript
             {
                 "message": "등록에 성공하였습니다.",
                 "serial": {
@@ -31,19 +32,22 @@
                     "createdAt": "2019-11-25T08:54:45.314Z"
                 }
             }
+        ```
 
     - errors
         - NotFoundSerialTargetError
-
+            ```javascript
                 {
                     "message": "해당하는 책이 존재하지 않습니다."
                 }
+            ```
 
         - UniqueConstraintError
-
+            ```javascript
                 {
                     "message": "해당하는 일련번호가 이미 존재합니다."
                 }
+            ```
 
 3. [delete] **/serials?id=1** id 에 해당하는 도서 serial 삭제
     - MANAGER, KING 권한
