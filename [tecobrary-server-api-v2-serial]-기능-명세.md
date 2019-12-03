@@ -15,8 +15,8 @@
     - req
         ```javascript
             {
-                bookId: target_book_id,
-                id: new_serial
+                "bookId": "target_book_id",
+                "id": "new_serial"
             }
         ```
 
