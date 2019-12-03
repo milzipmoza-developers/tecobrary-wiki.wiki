@@ -7,8 +7,14 @@
 1. [get] **/serials?bookId=1** book id 에 해당하는 책의 serial 의 전체 목록
     - MANAGER, KING 권한
     - res
-
-            
+        ```javascript
+            [
+                  { "id": "10", "status": "false" },
+                  { "id": "11", "status": "false" },
+                  { "id": "12", "status": "false" },
+                  { "id": "13", "status": "false" }
+            ]
+        ```
 
 2. [post] **/serials** id 에 해당하는 도서에 serial 을 추가
     - MANAGER, KING 권한
