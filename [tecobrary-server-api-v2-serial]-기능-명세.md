@@ -56,7 +56,7 @@
                 }
             ```
 
-3. [delete] **/serials?id=1** id 에 해당하는 도서 serial 삭제
+3. [delete] **/serials?number=1** number 가 serialNumber 에 해당하는 도서 serial 삭제
     - MANAGER, KING 권한
     - res
         ```javascript
