@@ -95,7 +95,31 @@
             ```
 
 4. [delete] **/rents**  serial 을 받아 도서 반납을 처리한다.
-
+    * req
+        ```javascript
         {
-            serial: target_serial
+            "serial": "return_target_serial"
         }
+        ```
+    * res
+        ```javascript
+        {
+            "serial": "return_target_serial",
+            "title": "return_target_book",
+            "message": "반납에 성공하였습니다."
+        }
+        ```
+        * 반납 가능한 상태가 아닌 경우, 본인이 대여한 책이 아닌 경우
+            ```
+            {
+                "serial": "return_target_serial",
+                "message": "대여 중인 도서가 아닙니다."
+            }
+            ```
+        * 존재하지 않는 SerialNumber 의 경우
+            ```javascript
+            {
+                "serial": "request_target_serial"
+                "message": "존재하지 않는 일련번호 입니다."
+            }
+            ```
