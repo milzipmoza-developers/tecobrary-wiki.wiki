@@ -16,6 +16,7 @@
 * [도메인 설계](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-spring%5D-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%84%A4%EA%B3%84)
 * [프로젝트 위키](https://github.com/milzipmoza-developers/tecobrary-server-api-v2/wiki)
 * [시행 착오](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%EC%8B%9C%ED%96%89-%EC%B0%A9%EC%98%A4)
+* [용어 사전](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-api-server-v2%5D-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
 
 1. User
 
