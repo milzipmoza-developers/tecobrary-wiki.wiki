@@ -110,7 +110,7 @@
         }
         ```
         * 반납 가능한 상태가 아닌 경우, 본인이 대여한 책이 아닌 경우
-            ```
+            ```javascript
             {
                 "serial": "return_target_serial",
                 "message": "대여 중인 도서가 아닙니다."
