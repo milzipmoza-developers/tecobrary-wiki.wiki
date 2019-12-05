@@ -64,11 +64,35 @@
     ```
 
 3. [post] **/rents**  serial과 userId 를 받아 도서 대여를 처리한다.
-
+    * req
+        ```javascript
         {
-            serial: target_serial,
-            userId: rent_request_user_id
+            "serial": target_serial,
+            "userId": rent_request_user_id
         }
+        ```
+
+    * res
+        ```javascript
+        {
+            "title": book_title,
+            "message": "대여에 성공하였습니다."
+        }
+        ```
+        * 이미 대여된 LibraryBook 의 경우
+            ```javascript
+            {
+                "title": book_title,
+                "message": "이미 대여 중인 책입니다."
+            }
+            ```
+        * 존재하지 않는 SerialNumber 의 경우
+            ```javascript
+            {
+                "serial": "request_target_serial"
+                "message": "존재하지 않는 일련번호 입니다."
+            }
+            ```
 
 4. [delete] **/rents**  serial 을 받아 도서 반납을 처리한다.
 
