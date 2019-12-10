@@ -86,7 +86,10 @@
         * 이미 대여된 LibraryBook 의 경우
             ```javascript
             {
-                "title": book_title,
+                "rentInfo": {
+                    "serial": 5,
+                    "userId": 1
+                },
                 "message": "이미 대여 중인 책입니다."
             }
             ```
