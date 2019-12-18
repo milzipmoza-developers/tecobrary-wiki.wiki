@@ -6,7 +6,10 @@
 #### common
 * [이용 방법](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Bcommon%5D-%EC%9D%B4%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 * [코드 컨벤션](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-* [AWS Architecture](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Bcommon%5D-AWS-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
+
+#### AWS
+* [Architecture](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Bcommon%5D-AWS-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
+* [Port](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5BAWS%5D-%EC%A0%90%EC%9C%A0-%EC%A4%91%EC%9D%B8-%ED%8F%AC%ED%8A%B8)
 
 #### tecobrary-express
 * [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-express)
