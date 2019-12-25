@@ -64,3 +64,12 @@
                 "message": "해당 일련번호를 삭제하였습니다."
             }
         ```
+    
+    - errors
+        - AlreadyRentStatusException
+            ```javascript
+                {
+                    "message": "이미 대여 중인 책입니다."
+                }
+            ```
+   
