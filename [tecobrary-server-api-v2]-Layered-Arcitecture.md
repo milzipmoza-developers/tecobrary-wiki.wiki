@@ -45,10 +45,20 @@
 
 1. User
 
+![User architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/User.png)
+
 2. LibraryBook
+
+![LibraryBook architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/LibraryBook.png)
 
 3. Serial
 
+![Serial architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/Serial.png)
+
 4. WishBook
 
+![WishBook architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/WishBook.png)
+
 5. RentHistory
+
+![RentHistory architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/RentHistory.png)
