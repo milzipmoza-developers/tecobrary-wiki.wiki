@@ -25,27 +25,27 @@
 1. User
 
     * [기능 명세](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2-user%5D-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
-    * [레이어 설계]()
+    * [레이어 설계](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2%5D-Layered-Arcitecture#user)
 
 2. LibraryBook
 
     * [기능 명세](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2-library-book%5D-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
-    * [레이어 설계]()
+    * [레이어 설계](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2%5D-Layered-Arcitecture#librarybook)
 
 3. Serial
 
     * [기능 명세](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2-serial%5D-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
-    * [레이어 설계]()
+    * [레이어 설계](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2%5D-Layered-Arcitecture#serial)
 
 4. WishBook
 
     * [기능 명세](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2-wish-book%5D-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
-    * [레이어 설계]()
+    * [레이어 설계](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2%5D-Layered-Arcitecture#wishbook)
 
 5. RentHistory
 
     * [기능 명세](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2-rent-history%5D-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
-    * [레이어 설계]()
+    * [레이어 설계](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%5Btecobrary-server-api-v2%5D-Layered-Arcitecture#renthistory)
 
 #### tecobrary-noti-slackbot
 * [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-noti-slackbot)
