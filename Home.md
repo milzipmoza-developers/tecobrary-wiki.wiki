@@ -20,7 +20,7 @@
 
 > 현재는 레포지토리들이 분산되어 있습니다. 추후 [milzipmoza-developers](https://github.com/milzipmoza-developers)의 레포지토리로 이관하여 관리할 예정입니다. 또한 [woowacourse](https://github.com/woowacourse)의 레포지토리로도 동일하게 이관할 예정입니다.
 
-### 테코브러리 Node REST Api
+### 테코브러리 Node Api
 
 * [tecobrary-express](https://github.com/TheDevLuffy/tecobrary-express) 레포지토리 바로가기
 
@@ -30,13 +30,13 @@
 * 19.11.01  초기 버전 및 현재 운영 중인 Node Express 기반의 API입니다.
 * 19.10.16  이후의 Node Express API의 커밋은 해당 레포지토리에 남깁니다.
 
-### 테코브러리 Spring REST Api
+### 테코브러리 Spring Api
 
 * [tecobrary-server-api-v2](https://github.com/milzipmoza-developers/tecobrary-server-api-v2) 레포지토리 바로가기
 
 #### 로그
 
-* 19.11.01  초기 버전 및 운영 중인 Node Express 기반 프로젝트를 SpringBoot 를 이용해 리팩토링하는 프로젝트입니다.
+* 19.11.01  초기 버전 및 운영 중인 Node Express 기반 프로젝트를 Spring Boot 로 변경하는 프로젝트입니다.
 * 19.11.01  Zenhub 를 이용해 프로젝트를 관리합니다.
 * 19.11.26 ~ 19.12.27 우아한테크코스 1기 레벨4의 프로젝트 주제로 선정되어 팀 프로젝트로 진행합니다.
 
