@@ -41,24 +41,24 @@
 
 ![basic architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/basic_architecture.png)
 
-### 도메인 별 계층 구조도
+## 도메인 별 계층 구조도
 
-1. User
+### User
 
 ![User architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/User.png)
 
-2. LibraryBook
+### LibraryBook
 
 ![LibraryBook architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/LibraryBook.png)
 
-3. Serial
+### Serial
 
 ![Serial architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/Serial.png)
 
-4. WishBook
+### WishBook
 
 ![WishBook architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/WishBook.png)
 
-5. RentHistory
+### RentHistory
 
 ![RentHistory architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/RentHistory.png)
