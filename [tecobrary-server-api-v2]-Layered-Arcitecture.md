@@ -27,6 +27,21 @@
 
 > 구글 프레젠테이션 [링크](https://docs.google.com/presentation/d/1LyZJxX2EErQHfmebZ-HAfbXxt_AbYjKhWvijTqOvV8o/edit?usp=sharing)에서 슬라이드로도 확인이 가능합니다.
 
+### 개괄
+
+> 레벨2 미니 프로젝트를 진행하면서 서비스 객체가 복잡해지는 것을 보고 고민한 설계 입니다. 좋은 설계가 있다면 수용하는 방향으로 리팩토링을 진행합니다.
+
+- 모든 ``Repository`` 객체와 레포지토리의 기본적인 동작을 구현하는 기본적인 ``Service`` 객체가 1대 1 관계로 존재합니다.
+- 모든 ``Controller`` 객체와 ``Service`` 객체는 1대 1 관계로 존재합니다.
+- Application Layer 의 ``Service`` 객체는 다음과 같이 두 종류로 분류할 수 있습니다.
+    - ``Repository`` 의 기본 동작을 구현하는 기본적인 ``Service`` 객체 (아래 그림의 B 그룹)
+    - ``Controller`` 가 사용하는 ``Service`` 객체 (아래 그림의 A 그룹)
+- A 그룹의 서비스와 B 그룹의 서비스는 1대 n 관계를 가집니다.
+
+![basic architecture](https://raw.githubusercontent.com/milzipmoza-developers/tecobrary-wiki/master/layered_architecture/basic_architecture.png)
+
+### 도메인 별 계층 구조도
+
 1. User
 
 2. LibraryBook
