@@ -20,16 +20,6 @@
 
 > 현재는 레포지토리들이 분산되어 있습니다. 추후 [milzipmoza-developers](https://github.com/milzipmoza-developers)의 레포지토리로 이관하여 관리할 예정입니다. 또한 [woowacourse](https://github.com/woowacourse)의 레포지토리로도 동일하게 이관할 예정입니다.
 
-### 테코브러리 Node Api
-
-* [tecobrary-express](https://github.com/TheDevLuffy/tecobrary-express) 레포지토리 바로가기
-
-#### 로그
-
-* 2019년 6월 배포
-* 19.11.01  초기 버전 및 현재 운영 중인 Node Express 기반의 API입니다.
-* 19.10.16  이후의 Node Express API의 커밋은 해당 레포지토리에 남깁니다.
-
 ### 테코브러리 Spring Api
 
 * [tecobrary-server-api-v2](https://github.com/milzipmoza-developers/tecobrary-server-api-v2) 레포지토리 바로가기
@@ -39,32 +29,6 @@
 * 19.11.01  초기 버전 및 운영 중인 Node Express 기반 프로젝트를 Spring Boot 로 변경하는 프로젝트입니다.
 * 19.11.01  Zenhub 를 이용해 프로젝트를 관리합니다.
 * 19.11.26 ~ 19.12.27 우아한테크코스 1기 레벨4의 프로젝트 주제로 선정되어 팀 프로젝트로 진행합니다.
-
-### 테코브러리 희망/신착도서 알림봇
-
-* [tecobrary-noti-slackbot](https://github.com/TheDevLuffy/tecobrary-noti-slackbot) 레포지토리 바로가기
-
-#### 프로젝트 요약
-
-* woowacourse 의 슬랙 채널에서 tecorvis 라는 앱을 동작시키는 API Server 입니다.
-* 자세한 내용은 레포지토리를 통해 확인이 가능합니다.
-
-#### 로그
-
-* 2019년 10월 28일 배포
-
-### 테코브러리 어드민 v1
-
-* [tecobrary-admin-client-v1](https://github.com/TheDevLuffy/tecobrary-admin-client-v1) 레포지토리 바로가기
-
-#### 프로젝트 요약
-
-* tecobrary 의 어드민 페이지입니다.
-* 프론트엔드 프레임워크인 Vue 로 작성한 프로젝트 입니다.
-
-#### 로그
-
-* 2019년 6월 배포
 
 ### 테코브러리 유저 v2
 
@@ -80,6 +44,42 @@
 #### 로그
 
 * 2019.11.29 레포지토리 이름을 tecobrary-react-user-client 에서 tecobrary-user-client-v2 로 변경합니다.
+
+### 테코브러리 희망/신착도서 알림봇
+
+* [tecobrary-noti-slackbot](https://github.com/TheDevLuffy/tecobrary-noti-slackbot) 레포지토리 바로가기
+
+#### 프로젝트 요약
+
+* woowacourse 의 슬랙 채널에서 tecorvis 라는 앱을 동작시키는 API Server 입니다.
+* 자세한 내용은 레포지토리를 통해 확인이 가능합니다.
+
+#### 로그
+
+* 2019년 10월 28일 배포
+
+### 테코브러리 Node Api
+
+* [tecobrary-express](https://github.com/TheDevLuffy/tecobrary-express) 레포지토리 바로가기
+
+#### 로그
+
+* 2019년 6월 배포
+* 19.11.01  초기 버전 및 현재 운영 중인 Node Express 기반의 API입니다.
+* 19.10.16  이후의 Node Express API의 커밋은 해당 레포지토리에 남깁니다.
+
+### 테코브러리 어드민 v1
+
+* [tecobrary-admin-client-v1](https://github.com/TheDevLuffy/tecobrary-admin-client-v1) 레포지토리 바로가기
+
+#### 프로젝트 요약
+
+* tecobrary 의 어드민 페이지입니다.
+* 프론트엔드 프레임워크인 Vue 로 작성한 프로젝트 입니다.
+
+#### 로그
+
+* 2019년 6월 배포
 
 ### 우아한테크도서관
 
