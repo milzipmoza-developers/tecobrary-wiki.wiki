@@ -6,3 +6,7 @@
 * `80` - nginx
 * `5000` - slack bot flask server
 * `8080` - node server
+
+2. TECOBRARY-DB `localhost`
+
+* `3306` - mariadb
