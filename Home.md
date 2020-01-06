@@ -58,6 +58,14 @@
 
 * 2019년 10월 28일 배포
 
+### 테코브러리 Node Api with Typescript
+
+* [tecobrary-express-typescript](https://github.com/milzipmoza-developers/tecobrary-express-typescript) 레포지토리 바로가기
+
+#### 로그
+* 19.11.14 현재 운영중인 Node Api 서버를 Spring Api 서버로 교체하기 전에 과정을 원활하게 하기 위해 프로젝트를 시작합니다.
+* 19.12.03 [tecobrary-server-api-v2](https://github.com/milzipmoza-developers/tecobrary-server-api-v2)에 집중하기 위해 프로젝트를 중단합니다.
+
 ### 테코브러리 Node Api
 
 * [tecobrary-express](https://github.com/TheDevLuffy/tecobrary-express) 레포지토리 바로가기
