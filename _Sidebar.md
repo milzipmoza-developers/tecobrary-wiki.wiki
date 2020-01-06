@@ -51,7 +51,7 @@
 * [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-noti-slackbot)
 
 #### [중단]tecobrary-express-typescript
-* [레포지토리 바로가기](https://github.com/milzipmoza-developers/tecobrary-express-typescript) 레포지토리 바로가기
+* [레포지토리 바로가기](https://github.com/milzipmoza-developers/tecobrary-express-typescript)
 
 #### tecobrary-user-client-v2
 * [레포지토리 바로가기](https://github.com/milzipmoza-developers/tecobrary-user-client-v2)
