@@ -50,7 +50,7 @@
 #### tecobrary-noti-slackbot
 * [레포지토리 바로가기](https://github.com/TheDevLuffy/tecobrary-noti-slackbot)
 
-#### [보류]tecobrary-express-typescript
+#### [중단]tecobrary-express-typescript
 * [레포지토리 바로가기](https://github.com/milzipmoza-developers/tecobrary-express-typescript) 레포지토리 바로가기
 
 #### tecobrary-user-client-v2
