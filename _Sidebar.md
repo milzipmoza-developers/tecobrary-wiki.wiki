@@ -63,5 +63,5 @@
 * [레포지토리 바로가기](https://github.com/milzipmoza-developers/tecobrary-elk)
 * 이용방법
 
-#### 오픈소스
-* [오픈소스 정보]()
+#### Open Source License
+* [오픈소스 정보](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EC%A0%95%EB%B3%B4)
