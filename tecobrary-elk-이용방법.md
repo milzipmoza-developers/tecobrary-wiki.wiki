@@ -38,7 +38,7 @@ elasticsearch:
   port: 9200
 ```
 
-4. [docker-compose.yml](https://github.com/milzipmoza-developers/tecobrary-server-api-v2/blob/develop/docker/docker-compose.yml) 파일에 tecobrary-elk 의 [docker-compose.yml](https://github.com/milzipmoza-developers/tecobrary-elk/blob/master/docker-compose.yml) 내용을 추가하고, api-server, mysql-db 컨테이너에 대한 네트워크 설정을 추가해줍니다. (네트워크는 편의상 하나로 묶었습니다. 분리해도 좋아요.) 
+4. tecobrary-server-api의 [docker-compose.yml](https://github.com/milzipmoza-developers/tecobrary-server-api-v2/blob/develop/docker/docker-compose.yml) 파일에 tecobrary-elk의 [docker-compose.yml](https://github.com/milzipmoza-developers/tecobrary-elk/blob/master/docker-compose.yml) 내용을 추가하고, api-server, mysql-db 컨테이너에 대한 네트워크 설정을 추가해줍니다. (네트워크는 편의상 하나로 묶었습니다. 분리해도 좋아요.) 
 ``` yaml
 version: "3.2"
 services:
