@@ -1,3 +1,6 @@
+> 해당 설계는 패키지 의존성의 복잡도가 높다는 피드백을 받았습니다.
+> 설계 개선을 높은 우선 순위로 가져가도록 합니다.
+
 ## Tecobrary Server Api V2 의 계층 구조
 
 기본적으로 Presentation Layer, Application Layer, Domain Layer, Infrastructure Layer 로 4-tier architecture pattern 으로 구조화 되어 있습니다.
